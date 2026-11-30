@@ -188,7 +188,7 @@
       <h3><a href="https://github.com/Sunnymark7/esp_downloadtool">ESP32 Firmware Flasher</a></h3>
       <p>Windows 一键固件烧录工具：自动识别 ZIP 固件布局、串口与芯片，并在失败时回退波特率。</p>
       <p><code>Python</code> <code>Tkinter</code> <code>esptool</code></p>
-      <sub>Last delivery · 2026-10</sub>
+      <sub>Last delivery · 2026-11</sub>
       <p><a href="https://github.com/Sunnymark7/esp_downloadtool"><strong>View repository →</strong></a></p>
     </td>
   </tr>
