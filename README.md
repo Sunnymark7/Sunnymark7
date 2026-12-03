@@ -201,7 +201,7 @@
       <h3><a href="https://github.com/Sunnymark7/embedded-reliability">embedded-reliability</a></h3>
       <p>Codex skill for evidence-based embedded C/C++ design, MCU-specific reliability, drivers and verification</p>
       <p><code>JavaScript</code></p>
-      <sub>Last delivery · 2026-11</sub>
+      <sub>Last delivery · 2026-12</sub>
       <p><a href="https://github.com/Sunnymark7/embedded-reliability"><strong>View repository →</strong></a></p>
     </td>
   </tr>
